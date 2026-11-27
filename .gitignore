@@ -1,0 +1,6 @@
+build/
+frames/
+audio/
+node_modules/
+*.pyc
+timeline.old.json
